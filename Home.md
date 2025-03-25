@@ -14,6 +14,6 @@
 ---
 
 - [项目参与指南](https://github.com/jdhnsu/C_DS_Algo/wiki/%E9%A1%B9%E7%9B%AE%E5%8F%82%E4%B8%8E%E6%8C%87%E5%8D%97)
-- [补充知识]()
+- [补充知识](https://github.com/jdhnsu/C_DS_Algo/wiki/%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85)
 - [常见问题解答]()
 ---
