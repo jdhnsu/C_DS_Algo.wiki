@@ -9,7 +9,7 @@
 ### 导航
 
 -  数据结构与算法
-    -   [顺序表](https://github.com/jdhnsu/C_DS_Algo/wiki#顺序表)
+    -   [顺序表](https://github.com/jdhnsu/C_DS_Algo/wiki#04_顺序表)
 
 ---
 
